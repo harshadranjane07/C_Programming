@@ -1,0 +1,20 @@
+#include<stdio.h>
+#include<stdlib.h>
+#include<fcntl.h>
+#include<unistd.h>
+int main()
+{
+    
+    int fd = 0;
+    fd = open("LB.txt",O_RDWR);
+    if(fd == -1)
+    {
+        printf("Unable to open file\n");
+        return EXIT_FAILURE;
+    }
+    else
+    {
+        printf("file gets successfully opend with fd: %d\n",fd);
+    }
+    return EXIT_SUCCESS;
+}
