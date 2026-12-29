@@ -1,0 +1,20 @@
+/*
+Write a recursive program which display below pattern.
+Output : A B C D E 
+*/
+
+#include<stdio.h>
+void Display(int iNo)
+{
+     
+    if(iNo<=69)
+    {
+        printf("%c\t",iNo);
+        Display(iNo+1);
+    }
+}
+int main()
+{
+    Display(65);
+    return 0;
+}
